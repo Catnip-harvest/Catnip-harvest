@@ -1,50 +1,54 @@
-<h1 align="center">Hi there, I'm Viet Hoang! 👋🤖</h1>
+## Hoang Quoc Viet
 
-<h3 align="center">Robotics Simulation Engineer | Edge AI Developer | Hardware Hacker</h3>
+Builder across AI, data, software, automation and physical systems. Ho Chi Minh City.
 
-<p align="center">
-  I am a soon-to-be engineering grad specializing in bridging the gap between hardware and intelligent software. I spend my time building high-fidelity robot simulations, training RL agents, and prototyping AIoT hardware at OpenLab.
-</p>
+I work on robots that have to survive contact with the real world, and on the unglamorous data
+plumbing around them. Reading Logistics Technology at UEH University, researching at OpenLab.
+Coursework finished Jun 2026, thesis defence Dec 2026, available full-time now.
 
-<p align="center">
-  <a href="https://vizhoang.vercel.app/"><strong>Explore my Portfolio »</strong></a>
-</p>
+**[vizhoang.vercel.app](https://vizhoang.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/vizhoang)** · 84.viethoang@gmail.com
 
----
+### What I am working on
 
-### 🛠️ My Tech Stack
+**Dual SO-101 teleoperation and ACT imitation learning.** 250 physical demonstration episodes,
+an Action Chunking with Transformers policy through LeRobot, evaluated in repeated five-episode
+batches rather than cherry-picked runs. Rollout instability turned out to be lighting and camera
+viewpoint, not the model. The fix was a rigid CAD-designed camera mount.
 
-**Robotics & Simulation:**  
-![ROS](https://img.shields.io/badge/ros-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white) 
-![Nvidia](https://img.shields.io/badge/NVIDIA-Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white) 
-![Gazebo](https://img.shields.io/badge/Gazebo-%23F3702A.svg?style=for-the-badge&logo=gazebo&logoColor=white)
+**Smart AS/RS capstone.** Project lead, 5-member team. An AGV base, a dual-crane lift and a
+6-DOF arm coordinated through an Isaac Sim digital twin, built at 1:5 scale. The point was to
+remove the human picking station that a suction-cup SCARA forces you to keep. It picks cubes.
+That is where the demo stops.
 
-**AI & Machine Learning:**  
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+**Mira on the edge.** Vietnamese ASR at 189 ms and Qwen2.5-0.5B at 20.09 tok/s prefill, running
+on an Arduino UNO Q with 1737 MB of RAM and no swap. Q4_0 beat Q4_K_M because llama.cpp repacks
+Q4_0 for ARM. Grasping does not work yet: the step from image coordinates to joint angles is
+missing, and the repo says so.
 
-**Languages & Hardware:**  
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Espressif](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+### How I work
 
----
+I publish the number I measured and name the part that does not work. On the edge build that
+meant three failures root-caused rather than worked around: a power crash traced to one USB-C
+port both powering the board and back-feeding a nested hub, a wake word that never fired
+mid-sentence because it was trained only on isolated words, and a system prompt that cost 70
+seconds a turn until prompt caching went in.
 
-### 🚀 What I'm Currently Working On
-- 🤖 **Autonomous Mobile Manipulator:** Building a Digital Twin of a Brightpick-inspired robot in NVIDIA Omniverse.
-- 📦 **AIMS System:** Prototyping edge-computing (ESP32) computer vision for real-time inventory tracking.
-- 🧠 **Action Chunking with Transformers (ACT):** Training imitation learning policies for robotic manipulation.
+It also meant rejecting MolmoAct2 on measurement, at 1.18x signal-to-noise and indistinguishable
+from noise, rather than shipping it and hoping.
 
----
+### Stack
 
-### 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Catnip-harvest&show_icons=true&theme=radical" alt="Viet's GitHub Stats" />
-</p>
+**Robotics** ROS 2, MoveIt, Nav2, URDF, Isaac Sim, Omniverse, Gazebo, LeRobot, 2D LiDAR SLAM
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/việt-hoàng-20324a234/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:84.viethoang@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+**Robot learning** ACT, imitation learning, demonstration collection, rollout evaluation
+
+**Edge inference** llama.cpp on ARM, GGUF quantisation benchmarking, Zipformer ASR, Piper TTS
+
+**Software and data** Python, C++, Linux, Docker, FastAPI, PyTorch, OpenCV, SQL, pandas, n8n
+
+**Hardware** SO-101 arms, AMR bases, ESP32-class microcontrollers, CAD, 3D printing
+
+### Recognition
+
+Top 5, Agentic AI Build Week · Top 12 of 1,500, iNext Leader · Top 7 and stage presenter,
+Qwen AI Build Day · Consolation Prize, CTD Scholar · Third Prize, UEH Young Researcher Award
